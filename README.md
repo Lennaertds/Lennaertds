@@ -13,7 +13,7 @@ The hinge between people and AI agents in every project. It provides a fixed pro
 ### 💪 [GymFreak](https://github.com/Lennaertds/GymFreak_Public)
 Evidence-based training insights on a real AI & data stack. Turns training history, sleep, diet, and more into insights against **cited literature**. All in one app.
 
-➡️ **Live at [gymfreak.be](https://gymfreak.be)**
+➡️ **Not Live anymore. [gymfreak.be](https://gymfreak.be)**
 
 ### ⛳ [Caddie](https://github.com/Lennaertds/Caddie_Public)
 Pocket caddie for competitive amateur golfers in Belgium and the Netherlands. Club recommendations, strokes gained, and skill prep. Runs locally; hosting is in progress.
