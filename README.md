@@ -1,25 +1,23 @@
-I am **Lennaert**, an AI & Data Engineering student at HOGENT. My projects focus on optimizing both people and agents, with a fixed project structure, reproducible tooling, and a well-founded documentation.
+I am **Lennaert**, a final-year AI & Data Engineering student at HOGENT. My projects focus on optimizing both people and AI agents through deterministic project structures, reproducible tooling, and clear documentation.
 
-At the moment I am working on cardine. GymFreak and Caddie are in the queue.
+Currently building **Cardine** (and benchmarking agent retrieval & token efficiency for my bachelor's thesis).
 
 ### 🔩 [Cardine](https://github.com/Lennaertds/cardine)
-The hinge between people and AI agents in every project. It provides a fixed project structure and the toolchain to start working efficiently right away. Two packages:
+The hinge (*cardo*) between people and AI agents in every project by replacing ad-hoc vibe coding with a fixed structure and sandboxed local tooling:
 
 | Package | What |
 |---------|------|
-| **[@lennaertds/cardine-lab](https://github.com/Lennaertds/cardine/tree/main/packages/lab)** ⚙️ | Reproducible AI-agent workstation for Arch / Hyprland (DSH, Jarvis, bwrap, Zed config) |
-| **[@lennaertds/cardine-structure](https://github.com/Lennaertds/cardine/tree/main/packages/structure)** 📁 | Project standard — proven `kern`-`solo`-`logging` tree for every project |
+| **[cardine](https://github.com/Lennaertds/cardine/tree/main/packages/structure)** 📁 | Project standard — idempotent `kern`-`solo`-`logging` scaffolder and docs tree |
+| **[@lennaertds/cardine-lab](https://github.com/Lennaertds/cardine/tree/main/packages/lab)** ⚙️ | Reproducible Arch/Hyprland agent workstation (Zed, DeepSeek Harness, `bwrap` cage, Jarvis MCP) |
 
 ### 💪 [GymFreak](https://github.com/Lennaertds/GymFreak_Public)
-Evidence-based training insights on a real AI & data stack. Turns training history, sleep, diet, and more into insights against **cited literature**. All in one app.
-
-➡️ **Not Live anymore. [gymfreak.be](https://gymfreak.be)**
+Evidence-based training and recovery platform built on an AI & data stack — correlating workout history, sleep, and nutrition against **cited sports-science literature**.
 
 ### ⛳ [Caddie](https://github.com/Lennaertds/Caddie_Public)
-Pocket caddie for competitive amateur golfers in Belgium and the Netherlands. Club recommendations, strokes gained, and skill prep. Runs locally; hosting is in progress.
+Shot-tracking and round-analytics web app for competitive amateur golfers — delivering club recommendations, strokes-gained metrics, and course prep.
 
-### 🏛️ [Accounting Flow](https://github.com/Lennaertds/Accounting_Flow) _(archived)_
-An ambitious zero-touch ERP concept with Peppol-first procurement. The project ran aground and has been archived, but the vision lives on in later designs.
+### 🏛️ [Accounting Flow](https://github.com/Lennaertds/Accounting_Flow) *(archived)*
+Zero-touch ERP and automated bookkeeping architecture with Peppol-first e-invoicing workflows.
 
 <!--
 Profile README — Lennaertds/Lennaertds
